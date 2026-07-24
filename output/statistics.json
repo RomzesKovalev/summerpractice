@@ -1,0 +1,165 @@
+{
+  "total_files": 290,
+  "total_size_bytes": 4856546175,
+  "total_size_mb": 4631.56,
+  "categories": {
+    "Видео": {
+      "count": 25,
+      "size_bytes": 394065610,
+      "size_mb": 375.81
+    },
+    "Документы": {
+      "count": 186,
+      "size_bytes": 101221580,
+      "size_mb": 96.53
+    },
+    "Программы": {
+      "count": 29,
+      "size_bytes": 4095806296,
+      "size_mb": 3906.07
+    },
+    "Архивы": {
+      "count": 5,
+      "size_bytes": 241031326,
+      "size_mb": 229.87
+    },
+    "Музыка": {
+      "count": 7,
+      "size_bytes": 176797,
+      "size_mb": 0.17
+    },
+    "Код": {
+      "count": 16,
+      "size_bytes": 1265340,
+      "size_mb": 1.21
+    },
+    "Изображения": {
+      "count": 13,
+      "size_bytes": 22675392,
+      "size_mb": 21.62
+    },
+    "Другое": {
+      "count": 9,
+      "size_bytes": 303834,
+      "size_mb": 0.29
+    }
+  },
+  "extensions": {
+    ".docx": {
+      "count": 68,
+      "size_bytes": 24849148
+    },
+    ".pdf": {
+      "count": 63,
+      "size_bytes": 65466619
+    },
+    ".exe": {
+      "count": 27,
+      "size_bytes": 3812576088
+    },
+    ".mp4": {
+      "count": 22,
+      "size_bytes": 368145300
+    },
+    ".txt": {
+      "count": 18,
+      "size_bytes": 541903
+    },
+    ".xlsx": {
+      "count": 18,
+      "size_bytes": 500827
+    },
+    ".doc": {
+      "count": 12,
+      "size_bytes": 1202176
+    },
+    ".jpg": {
+      "count": 11,
+      "size_bytes": 19170006
+    },
+    ".html": {
+      "count": 8,
+      "size_bytes": 319881
+    },
+    ".ogg": {
+      "count": 6,
+      "size_bytes": 86729
+    },
+    ".json": {
+      "count": 4,
+      "size_bytes": 8845
+    },
+    ".pptx": {
+      "count": 4,
+      "size_bytes": 6061861
+    },
+    ".bat": {
+      "count": 4,
+      "size_bytes": 6521
+    },
+    ".mov": {
+      "count": 3,
+      "size_bytes": 25920310
+    },
+    ".zip": {
+      "count": 3,
+      "size_bytes": 63294332
+    },
+    ".msi": {
+      "count": 2,
+      "size_bytes": 283230208
+    },
+    ".png": {
+      "count": 2,
+      "size_bytes": 3505386
+    },
+    ".py": {
+      "count": 2,
+      "size_bytes": 13608
+    },
+    ".xls": {
+      "count": 2,
+      "size_bytes": 2564608
+    },
+    ".rar": {
+      "count": 2,
+      "size_bytes": 177736994
+    },
+    ".js": {
+      "count": 1,
+      "size_bytes": 25359
+    },
+    ".mp3": {
+      "count": 1,
+      "size_bytes": 90068
+    },
+    ".drawio": {
+      "count": 1,
+      "size_bytes": 11035
+    },
+    ".odt": {
+      "count": 1,
+      "size_bytes": 34438
+    },
+    ".db": {
+      "count": 1,
+      "size_bytes": 32768
+    },
+    ".config": {
+      "count": 1,
+      "size_bytes": 174
+    },
+    ".pdb": {
+      "count": 1,
+      "size_bytes": 159192
+    },
+    ".xml": {
+      "count": 1,
+      "size_bytes": 897647
+    },
+    ".sys": {
+      "count": 1,
+      "size_bytes": 94144
+    }
+  }
+}
