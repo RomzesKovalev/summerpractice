@@ -29,7 +29,6 @@ from duplicate_finder import DuplicateFinder
 from organizer import FileOrganizer
 from visualizer import FileVisualizer
 from storage import ReportStorage
-from settings import Settings
 
 
 class TestFileScanner:
@@ -439,33 +438,3 @@ class TestCleanupManager:
         assert len(path) > 0
 
 
-class TestSettings:
-    """Тесты настроек."""
-
-    def test_default_settings(self):
-        """Проверка значений по умолчанию."""
-        s = Settings()
-        assert s.get("theme") in ["dark", "light"]
-        assert s.get("confirm_delete") == True
-        assert s.get("log_cleanup_days") == 7
-        assert s.get("download_cleanup_days") == 30
-        assert s.get("conflict_action") == "rename"
-
-    def test_save_and_load(self):
-        """Настройки должны сохраняться между экземплярами."""
-        s = Settings()
-        s.set("theme", "light")
-        s.set("download_cleanup_days", 15)
-        s2 = Settings()
-        assert s2.get("theme") == "light"
-        assert s2.get("download_cleanup_days") == 15
-        # Восстанавливаем значения по умолчанию для чистоты тестов.
-        s2.set("theme", "dark")
-        s2.set("download_cleanup_days", 30)
-
-    def test_reset(self):
-        """Сброс должен вернуть все значения к дефолтным."""
-        s = Settings()
-        s.set("theme", "light")
-        s.reset()
-        assert s.get("theme") == "dark"

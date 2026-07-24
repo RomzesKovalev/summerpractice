@@ -83,8 +83,7 @@ class FileOrganizerApp:
         self.organizer = None
         self.storage = ReportStorage()
         self.cleanup_manager = CleanupManager()
-        self.target_path = tk.StringVar(value=str(Path.home() / "Downloads"))
-
+        self.target_path = tk.StringVar(value="")
         # Для хранения результатов поиска
         self._current_items = []
         self._selected_items = set()
@@ -100,8 +99,8 @@ class FileOrganizerApp:
         # ═══════════════════════════════════════════════════════
         self._load_persistent_log()
         self._log("🚀 File Organizer Pro запущен")
-        self._log(f"📂 Папка по умолчанию: {self.target_path.get()}")
-        self._log("Выберите папку и нажмите 'Сканировать'")
+        self._log("📂 Выберите папку для анализа")
+        self._log("Нажмите 'Обзор' или введите путь вручную")
 
     def _setup_styles(self):
         """Стили."""
@@ -449,6 +448,10 @@ class FileOrganizerApp:
 
     def _scan(self):
         def task():
+            if not self.target_path.get().strip():
+                self.root.after(0, lambda: messagebox.showwarning("Внимание", "Сначала выберите папку!"))
+                return
+
             self._set_status("⏳ Сканирование...", 0, "warning")
             self._log(f"🔍 Сканирование: {self.target_path.get()}")
 
